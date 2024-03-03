@@ -30,13 +30,13 @@ ExecStart=/home/<your home dir>/hello.sh
 
 Systemctl is important in managing the services run through system. The following commands will be essential in managing these services.
 Important commands
-•	# systemctl start [name.service]
-•	# systemctl stop [name.service]
-•	# systemctl restart [name.service]
-•	# systemctl reload [name.service]
-•	$ systemctl status [name.service]
-•	# systemctl is-active [name.service]
-•	$ systemctl list-units --type service --all
+•  systemctl start [name.service]
+•  systemctl stop [name.service]
+•  systemctl restart [name.service]
+•  systemctl reload [name.service]
+•  systemctl status [name.service]
+•  systemctl is-active [name.service]
+•  systemctl list-units --type service --all
 
 
 Note: If the .service file is changed. Then the command `sudo systemctl daemon-reload` command
