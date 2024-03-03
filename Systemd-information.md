@@ -3,9 +3,10 @@
 
 ## Overview on systemd
  
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/756c1188-d580-4cbd-8ab7-18dbf388f953)
 
 
-Creating and running a service
+** Creating and running a service ** 
 First in the process we create a .sh file containing the commands that we would like to execute for the designated service. 
 Example
 #!/bin/bash
