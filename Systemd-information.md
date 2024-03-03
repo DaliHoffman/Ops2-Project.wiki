@@ -37,6 +37,6 @@ Important commands
 *  systemctl status [name.service]
 *  systemctl is-active [name.service]
 *  systemctl list-units --type service --all
-
+*  sudo journalctl -u "Filename" -e
 
 Note: If the .service file is changed. Then the command `sudo systemctl daemon-reload` command
