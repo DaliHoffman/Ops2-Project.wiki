@@ -61,29 +61,29 @@ strict_variables = true
 `
 
 Start Puppet server and enable it to start on boot time with the following command:
-`$ sudo systemctl start puppetserver
+` $ sudo systemctl start puppetserver
 
-$ sudo systemctl enable puppetserver`
+$ sudo systemctl enable puppetserver `
 
 **Step 7: Install Puppet agent**
 
 On agent nodes use this command to install Puppet
 
-`$ wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
+` $ wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
 $ sudo dpkg -i puppet6-release-bionic.deb
 $ sudo apt update
 
-$ sudo apt-get install puppet-agent`
+$ sudo apt-get install puppet-agent `
 
 **NOTE: Repeat same step with referencing absolute path to bash for ease of use**
 
 Start the puppet service:
-`sudo /opt/puppetlabs/bin/puppet resource service puppet ensure=running enable=true`
+` sudo /opt/puppetlabs/bin/puppet resource service puppet ensure=running enable=true `
 
 **Step 8: Configure Puppet agent**
-  Add `10/2/0/4 mgmt-a` to the `/etc/hosts` file
+  Add `10/2/0/4 mgmt-a` to the ` /etc/hosts ` file
 
-Add the server value to the [main] section of the node's /etc/puppet/puppet.conf file, replacing puppet.example.com with the FQDN of our Puppet master:
+Add the server value and other required vairables to the [main] section of the node's ` /etc/puppet/puppet.conf ` 
 
 `
 [main]
@@ -94,19 +94,19 @@ certname= db-cert.foo.org.nz
 [master]
 vardir = /var/lib/puppet
 cadir  = /var/lib/puppet/ssl/ca
-dns_alt_names = puppet`
+dns_alt_names = puppet `
 
 Restart the Puppet service:
 ` $ sudo systemctl start puppet
-$ sudo systemctl enable puppet`
+$ sudo systemctl enable puppet `
 
 **Step 9: Sign certificates on the certificate authority (CA) master**
 
 On the Puppet master:
 
-Run sudo `/opt/puppetlabs/bin/puppetserver ca list` to see any outstanding requests.
+Run sudo ` /opt/puppetlabs/bin/puppetserver ca list ` to see any outstanding requests.
 
-Run `sudo /opt/puppetlabs/bin/puppetserver ca sign` <NAME> to sign a request.
+Run ` sudo /opt/puppetlabs/bin/puppetserver ca sign ` <NAME> to sign a request.
 
 
 **Step 10: Test server/agent relationship has been established**
