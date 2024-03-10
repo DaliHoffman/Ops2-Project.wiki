@@ -12,7 +12,7 @@
 
 # Installing Puppet Master and Puppet Slave
 
-** Step 1: Configure /etc/hosts file with puppet master on both the agent and puppet master **
+**Step 1: Configure /etc/hosts file with puppet master on both the agent and puppet master**
 
 ` 10.2.0.4 mgmt-a `
 
