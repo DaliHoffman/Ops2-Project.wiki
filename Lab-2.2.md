@@ -18,9 +18,9 @@
 
 **Step 2: Install puppet server on Puppet Master**
 
-` $ wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
-$ sudo dpkg -i puppet6-release-bionic.deb
-$ sudo apt update `
+`$ wget https://apt.puppetlabs.com/puppet6-release-bionic.deb`
+`$ sudo dpkg -i puppet6-release-bionic.deb`
+`$ sudo apt update `
 
 ` sudo apt-get install puppetserver `
 
@@ -37,11 +37,11 @@ $ sudo apt update `
 ` export PATH="/opt/puppetlabs/server/apps/puppetserver/bin:$PATH" `
 ` source ~/.bashrc `
 
-**Step 5: Adjust memory allocation that puppet server uses on mgmt-a**
+**Step 6: Adjust memory allocation that puppet server uses on mgmt-a**
 
 in the `/etc/default/puppetserver ` file change the line `  JAVA_ARGS="- Xms2g -Xmx2g" ` to  `JAVA_ARGS="-Xms512m -Xmx512m"`
 
-**Step 6: Configure Puppet Master**
+**Step 7: Configure Puppet Master**
 
 Update /etc/puppet/puppet.conf and add the dns_alt_names line to the section [main], replacing puppet.example.com with our own FQDN:
 
@@ -61,45 +61,45 @@ Update /etc/puppet/puppet.conf and add the dns_alt_names line to the section [ma
 `
 
 Start Puppet server and enable it to start on boot time with the following command:
-` $ sudo systemctl start puppetserver
+` $ sudo systemctl start puppetserver`
 
-$ sudo systemctl enable puppetserver `
+`$ sudo systemctl enable puppetserver `
 
-**Step 7: Install Puppet agent**
+**Step 8: Install Puppet agent**
 
 On agent nodes use this command to install Puppet
 
-` $ wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
-$ sudo dpkg -i puppet6-release-bionic.deb
-$ sudo apt update
+` $ wget https://apt.puppetlabs.com/puppet6-release-bionic.deb`
+`$ sudo dpkg -i puppet6-release-bionic.deb`
+`$ sudo apt update`
 
-$ sudo apt-get install puppet-agent `
+`$ sudo apt-get install puppet-agent `
 
 **NOTE: Repeat same step with referencing absolute path to bash for ease of use**
 
 Start the puppet service:
 ` sudo /opt/puppetlabs/bin/puppet resource service puppet ensure=running enable=true `
 
-**Step 8: Configure Puppet agent**
+**Step 9: Configure Puppet agent**
   Add `10/2/0/4 mgmt-a` to the ` /etc/hosts ` file
 
 Add the server value and other required vairables to the [main] section of the node's ` /etc/puppet/puppet.conf ` 
 
-`[main]
-ssldir = /var/lib/puppet/ssl
-server = mgmt-a
-certname= db-cert.foo.org.nz
+`[main]`
+`ssldir = /var/lib/puppet/ssl`
+`server = mgmt-a`
+`certname= db-cert.foo.org.nz`
 
-[master]
-vardir = /var/lib/puppet
-cadir  = /var/lib/puppet/ssl/ca
-dns_alt_names = puppet`
+`[master]`
+`vardir = /var/lib/puppet`
+`cadir  = /var/lib/puppet/ssl/ca`
+`dns_alt_names = puppet`
 
 Restart the Puppet service:
-`$ sudo systemctl start puppet
-$ sudo systemctl enable puppet`
+`$ sudo systemctl start puppet`
+`$ sudo systemctl enable puppet`
 
-**Step 9: Sign certificates on the certificate authority (CA) master**
+**Step 10: Sign certificates on the certificate authority (CA) master**
 
 On the Puppet master:
 
@@ -108,11 +108,11 @@ Run ` sudo /opt/puppetlabs/bin/puppetserver ca list ` to see any outstanding req
 Run ` sudo /opt/puppetlabs/bin/puppetserver ca sign ` <NAME> to sign a request.
 
 
-**Step 10: Test server/agent relationship has been established**
+**Step 11: Test server/agent relationship has been established**
 
 ![MicrosoftTeams-image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/5bfc0343-fce2-4b2a-bbe3-efb82a6c5e67)
 
-**Step 11: Test pinging between host names has been configured**
+**Step 12: Test pinging between host names has been configured**
 
 <img width="455" alt="ping" src="https://github.com/DaliHoffman/Ops2-Project/assets/90590030/d1f63cd2-eaa5-42a5-b9ab-130322c82ef6">
 
