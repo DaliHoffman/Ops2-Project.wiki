@@ -85,8 +85,7 @@ Start the puppet service:
 
 Add the server value and other required vairables to the [main] section of the node's ` /etc/puppet/puppet.conf ` 
 
-`
-[main]
+`[main]
 ssldir = /var/lib/puppet/ssl
 server = mgmt-a
 certname= db-cert.foo.org.nz
@@ -94,17 +93,17 @@ certname= db-cert.foo.org.nz
 [master]
 vardir = /var/lib/puppet
 cadir  = /var/lib/puppet/ssl/ca
-dns_alt_names = puppet `
+dns_alt_names = puppet`
 
 Restart the Puppet service:
-` $ sudo systemctl start puppet
-$ sudo systemctl enable puppet `
+`$ sudo systemctl start puppet
+$ sudo systemctl enable puppet`
 
 **Step 9: Sign certificates on the certificate authority (CA) master**
 
 On the Puppet master:
 
-Run sudo ` /opt/puppetlabs/bin/puppetserver ca list ` to see any outstanding requests.
+Run ` sudo /opt/puppetlabs/bin/puppetserver ca list ` to see any outstanding requests.
 
 Run ` sudo /opt/puppetlabs/bin/puppetserver ca sign ` <NAME> to sign a request.
 
