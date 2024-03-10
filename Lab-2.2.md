@@ -51,7 +51,7 @@ Update /etc/puppet/puppet.conf and add the dns_alt_names line to the section [ma
 `logdir = /var/log/puppetlabs/puppetserver`
 `rundir = /var/run/puppetlabs/puppetserver`
 `pidfile = /var/run/puppetlabs/puppetserver/puppetserver.pid`
-codedir = /etc/puppetlabs/code'
+`codedir = /etc/puppetlabs/code`
 
 `[main]`
 `certname = mgmt-a.foo.org.nz`
