@@ -43,7 +43,7 @@ in the `/etc/default/puppetserver ` file change the line `  JAVA_ARGS="- Xms2g -
 
 **Step 7: Configure Puppet Master**
 
-Update /etc/puppet/puppet.conf and add the dns_alt_names line to the section [main], replacing puppet.example.com with our own FQDN:
+Update /etc/puppet/puppet.conf and add the dns_alt_names line to the section [main]
 
 `[server]`
 `dns_alt_names = mgmt-a,mgmt-a.foo.org.nz,puppetmaster, puppet`
