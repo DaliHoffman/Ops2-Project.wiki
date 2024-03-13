@@ -1,5 +1,7 @@
 Per ticket #752
 
+Changing the bash prompts to describe the purpose of the machine
+
 **Editing ~/.bashrc**
 
 Here I am on the application server and adding the line:
