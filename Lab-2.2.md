@@ -37,6 +37,17 @@
 ` export PATH="/opt/puppetlabs/server/apps/puppetserver/bin:$PATH" `
 ` source ~/.bashrc `
 
+**Also change the visudo file on each agent machine to use sudo puppet agent without having to use absolute path**
+
+**Original line in the Visudo file**
+
+Defaults        `secure_path="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin"`
+
+**Change to**
+Defaults        
+`secure_path="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin:/opt/puppetlabs/puppet/bin"`
+
+
 **Step 6: Adjust memory allocation that puppet server uses on mgmt-a**
 
 in the `/etc/default/puppetserver ` file change the line `  JAVA_ARGS="- Xms2g -Xmx2g" ` to  `JAVA_ARGS="-Xms512m -Xmx512m"`
