@@ -1,6 +1,6 @@
 Per ticket #752
 
-Changing the bash prompts to describe the purpose of the machine
+Editing the bash prompts to describe the purpose of the machine
 
 **Editing ~/.bashrc**
 
