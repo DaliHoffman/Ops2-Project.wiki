@@ -9,6 +9,11 @@ Create an `init.pp` file in the manifests subdirectory.
 
 **NOTE:LAB Syntax is incorrect. It must be amended to the following to avoid errors. Notification has also been added to notify user when NTP has been checked**
 
+This was found out through consulting the `puppetserver.log` files 
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/1366e1fc-0bf9-43b8-aa1d-4d413e1572d7)
+
+
 ![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/d1d490c7-154c-4ba7-9e1e-dc2bbf1c887c)
 
 Retrieve the `ntp.conf.erb` file from the OE2 GitHub repository.
