@@ -7,11 +7,11 @@ of related classes. We’ve used classes already, but you may not have paid much
 based on an example from Pro Puppet by James Turnbull. In this module, we will handle not just the installation and
 configuration of a service, but also pre-installation tasks, operation, and ongoing maintenance of the service.
 
-** Today we will need access to our DB Server and our MGMT Server **
+**Today we will need access to our DB Server and our MGMT Server**
 
 ## Module set up 
 
-** MGMT Server **
+**MGMT Server**
 
 Create a standard module structure with the following files and directories in the `/etc/puppetlabs/code/modules`
 directory of your puppetmaster.
