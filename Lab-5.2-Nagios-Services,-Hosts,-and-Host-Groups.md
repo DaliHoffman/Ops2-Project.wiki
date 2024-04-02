@@ -27,5 +27,29 @@ Confirm that servers are being monitored
 
 **Note mgmt-a was not working this was because it was monitoring public ip address. Adding the private ip address of the machine to `/etc/hosts` file fixes this error to direct to that machine**
 
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/86f8b080-443b-4a9f-bb9d-541fed061b8f)
+
+
+**Create SSH-Host groups and apply to all our servers**
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/4da7ca30-0ed8-4784-b4bc-f84bad4b42b1)
+
+**Create DB-Host Group and apply to our database server**
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/03f59484-816d-4f3c-8f93-743b171326a6)
+
+**Create and apply required services** 
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/26c42883-3806-49f2-b64f-5d7636fae10a)
+
+**Verify the services are working correctly**
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/296608d3-79d1-49fb-9c65-ca821f0b2f1b)
+
+
+
+
+
+
 
 
