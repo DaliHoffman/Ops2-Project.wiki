@@ -22,6 +22,34 @@
 **Step-4- update `/etc/puppetlabs/code/modules/nagios/manifests/install.pp` file to ensure that the `nagios-nrpe-plugin` is installed**
 
 
+**Step-5 Check that the command runs locally to ensure there are no errors**
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/cc7eec40-92e3-4670-9fcc-504273aed0c2)
+
+**NOTE: This has not run correctly**
+
+### Troubleshooting issue.
+After researching online and adding local firewall rules allowing for these connections, it is noted that the Azure Firewalls for the NSG's will need to be changed. Email Manager requesting that these ports can be opened to the specific IP addresses.
+
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/88704534-0199-42b6-b3cd-fd4a72a78af4)
+
+
+**NOTE: adjust firewalls to allow connections locally also**
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/4eefaae9-0d25-4f56-a17a-70e6aae6b9b3)
+
+**Step-6 Test locally and ater check working on Nagios**
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/e52d8b3c-3782-4760-82d7-03fef3ccec15)
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/ea9700a6-435f-4212-bde9-766f21868389)
+
+
+
+
+
+
 
 
 
