@@ -5,9 +5,9 @@
 **Private IP addresses of servers**
 
 app 10.2.0.5
-backup 10.2.0.4
+backup 10.2.0.7
 db 10.2.0.6
-mgmt 10.2.0.7
+mgmt 10.2.0.4
 
 **Public IP addresses of servers**
 
