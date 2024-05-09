@@ -1,7 +1,7 @@
 #   *Title of Lab*   #
 Lab for reference: **Link to pdf**
 
-Aim of lab: **"Installing stuffs"
+Aim of lab: **Installing stuffs**
 
 #### Step 1:
 
