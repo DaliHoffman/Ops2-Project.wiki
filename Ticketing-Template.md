@@ -1,8 +1,5 @@
 ### Start Of Ticket: ###
 
-
-
-
 Dear "User:,
 
 Your ticket has been received, it will be resolved in approximately:
