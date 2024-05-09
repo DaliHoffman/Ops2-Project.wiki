@@ -26,6 +26,8 @@ This issue has been resolved please refer to the documentation for a detailed ex
 
 *Link to wiki page*
 
+If you have any more problems to not hesitate to create another ticket.
+
 Regards,
 
 Name
