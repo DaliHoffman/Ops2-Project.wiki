@@ -39,7 +39,6 @@ Extracting the archive to a test directory then exploring it:
 ![image](https://github.com/DaliHoffman/Ops2-Project/assets/104882313/8d172fe1-9b15-4cb3-ac85-cac874acf578)
 
 
-
 #### Step 7:
 Then removing the archive:
 
@@ -48,3 +47,4 @@ Then removing the archive:
 ## Full recording of installation ##
 
 [![asciicast](https://asciinema.org/a/5a7Vz93Fp3LHhcstIxj76NkhV.svg)](https://asciinema.org/a/5a7Vz93Fp3LHhcstIxj76NkhV)
+
