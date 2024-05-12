@@ -50,3 +50,11 @@ This recovery plan follows the 3-2-1 backup strategy and utilizes Borg Backup ac
 
 ## Time to do backups. 
 - **When to Schedule:** Planning out of regular office hours as to not disrupt our Servers while they are being used by Staff.
+
+## What to backup?
+All Servers will be backed up completely each week. Below are some important directories that will need to have extra care in backing up as they are very important to the running of our services. 
+- **Database Server:** The important `/etc/mysql` Directory which stores our configuration settings for our Mysql server will be backed up along with our `/etc/puppetlabs` directory will need a backup of our Puppet configuration settings
+- **Management Server:** On our Management Server, we will need backups of our `/etc/apache2`, `/etc/puppetlabs`, `/etc/nagios3` and our `/etc/nagios-plugins` directories.
+- **Application Server:** `/etc/apache2`, `/etc/puppetlabs` and `/var/www/owncloud`
+- **Backup Server:** `/etc/puppetlabs`
+
