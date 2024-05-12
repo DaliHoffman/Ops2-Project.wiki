@@ -1,7 +1,7 @@
 #  Getting started with Backups - Borg  #
 Lab for reference: **Link to pdf**
 
-Aim of lab: ****
+Aim of lab: ** Installing and Testing borg **
 
 #### Step 1:
 Installing borg from repo:
