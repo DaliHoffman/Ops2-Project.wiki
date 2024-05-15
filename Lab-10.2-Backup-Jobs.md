@@ -1,4 +1,4 @@
-#   *Title of Lab*   #
+#   *Lab 10.2 Backup Jobs*   #
 Lab for reference: 
 [Lab_10_2__Backup_Jobs.pdf](https://github.com/DaliHoffman/Ops2-Project/files/15315962/Lab_10_2__Backup_Jobs.pdf)
 
