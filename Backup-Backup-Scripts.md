@@ -76,7 +76,7 @@ In home ~:
 ./restore.sh
 
 If not found make the file: **restore.sh**
-```
+```console
 #!/bin/bash
 
 # Restore script for Application Server
