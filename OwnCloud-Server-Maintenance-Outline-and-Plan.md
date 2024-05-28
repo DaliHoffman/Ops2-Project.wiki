@@ -30,13 +30,6 @@ Ensure the continuous uptime of OwnCloud on the application server throughout th
 - Notify the lecturer beforehand if there are any work commitments or schedule constraints.
 - Promptly inform the lecturer in case of unforeseen urgent matters during the assessment period.
 
-## Evaluation Criteria
-- Continuous uptime of OwnCloud.
-- Effectiveness of monitoring and alert systems.
-- Adherence to best practices and documentation requirements.
-- Timely communication and collaboration within the team.
-- Quality of documentation and justification for actions and decisions.
-
 ## Schedule
 - **Primary Contact:** Dali will be the primary contact person for the first half of the assessment period.
 - **Rotation:** Each team member will take responsibility for the second half of the time.
