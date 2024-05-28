@@ -58,3 +58,7 @@ All Servers will be backed up completely each week. Below are some important dir
 - **Management Server:** Back up the `/etc/apache2`, `/etc/puppetlabs`, `/etc/nagios3`, and `/etc/nagios-plugins` directories.
 - **Application Server:** Back up the `/etc/apache2`, `/etc/puppetlabs`, and `/var/www/owncloud` directories.
 - **Backup Server:** Back up the `/etc/puppetlabs` directory.
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/35f3f48b-92d8-4bec-8141-87fd14c78f3c)
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/9cc327c5-1cd3-4e52-8795-1d0b123b27a3)
