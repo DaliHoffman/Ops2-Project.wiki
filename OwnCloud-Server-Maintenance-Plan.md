@@ -42,3 +42,11 @@ Ensure the continuous uptime of OwnCloud on the application server throughout th
 - **Rotation:** Each team member will take responsibility for the second half of the time.
 
 By adhering to this plan, we aim to ensure the uptime of OwnCloud, effectively utilize monitoring tools, and provide comprehensive documentation to meet the assessment criteria.
+
+## Script to be run in case of web server going down
+
+**The below script is to be run in case of server outage. This will restore the server to the most recent backup and ensure that the webserver is running correctly. NOTE: This script is only to be run when the error has been identified**
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/6dc84397-82a3-40a6-b868-6e107c20c05d)
+
+
