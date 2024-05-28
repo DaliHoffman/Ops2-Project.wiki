@@ -63,3 +63,45 @@ For this exercise we have chosen to use GPG (GNU Privacy Guard)
 #### Step 6: Send .gpg to the Manager for decryption while remembering passphrase
 
 
+### How to Decrypt .gpg files
+
+**Decryption Instructions for Team Manager (Windows)**
+
+**Install GPG for Windows:**
+
+1. Download and install Gpg4win from [gpg4win.org](https://www.gpg4win.org/).
+
+**Decrypt the File:**
+
+1. Open a command prompt.
+2. Navigate to the directory containing the encrypted file.
+3. Run the following command:
+    ```shell
+    gpg -d owncloud_user_credentials.txt.gpg > owncloud_user_credentials.txt
+    ```
+4. Enter the passphrase when prompted.
+
+By following these steps, you can securely transfer and decrypt the file on your Windows computer.
+
+**Decryption Instructions for Team Manager (Linux)**
+
+**Install GPG for Linux:**
+
+1. GPG is often pre-installed on Linux distributions. If not, you can install it using your package manager. For example, on Debian-based systems (e.g., Ubuntu), you can install GPG by running:
+    ```bash
+    sudo apt-get install gnupg
+    ```
+
+**Decrypt the File:**
+
+1. Open a terminal.
+2. Navigate to the directory containing the encrypted file.
+3. Run the following command:
+    ```bash
+    gpg -d owncloud_user_credentials.txt.gpg > owncloud_user_credentials.txt
+    ```
+4. Enter the passphrase when prompted.
+
+By following these steps, you can securely transfer and decrypt the file on your Linux computer.
+
+
