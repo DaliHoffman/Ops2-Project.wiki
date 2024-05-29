@@ -117,5 +117,6 @@ Restart Apache to apply the changes.
 ![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/81914697-10f0-4f10-b77f-0b6b9179656e)
 
 
+## As our System Administrators currently do not have access to a free domain, we are utilizing a self-signed SSL certificate. However, we acknowledge the importance of enhancing security measures. Once a domain name is supplied or approved by our stakeholders, we will promptly generate a certificate for the application. This will provide a more secure experience for our users, ensuring their data remains protected during transmission.
 
 
