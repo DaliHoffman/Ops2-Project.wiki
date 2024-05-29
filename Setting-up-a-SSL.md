@@ -23,6 +23,7 @@ Use OpenSSL to generate the SSL certificate and key.
 
 `sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/apache2/ssl/apache-selfsigned.key -out /etc/apache2/ssl/apache-selfsigned.crt`
 
+
 During this process, you’ll be asked to provide information such as your country, state, city, organization name, and a common name (your domain name or server's IP address).
 
 ## Step 4: Configure Apache to Use the SSL Certificate
