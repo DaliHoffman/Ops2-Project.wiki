@@ -93,7 +93,13 @@ sudo rsync -avz -e "ssh $SSH_OPTIONS" group-a@backup-a:/home/group-a/backup_data
 # Restore /var/www/owncloud directory
 sudo rsync -avz -e "ssh $SSH_OPTIONS" group-a@backup-a:/home/group-a/backup_data/app-a/var_www_owncloud_backup/ /var/www/owncloud/
 
+# Restore Our backup Database to our Database Server
+sudo rsync -avz -e ssh group-a@backup-a:/home/group-a/backup_data/db-backupssql/"CHOOSEAPPROPRIATETIMESTAMP"db-backup.sql /home/group-a/datarecovery/db-backup.sql
+
+mysql -u oc_admin1 -p owncloud < /home/group-a/datarecovery/db-backup.sql
+
 ```
+
 
 
 
