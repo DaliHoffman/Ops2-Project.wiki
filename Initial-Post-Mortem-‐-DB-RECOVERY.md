@@ -28,4 +28,10 @@ After deleting the directory to further improve our data protection standards. T
 
 
 ## Troubleshooting:
+Changing password on DB to ensure that their are no more incidents on the default root user.
+After logging into the database, the password must be changed.
+
+<img width="533" alt="image" src="https://github.com/DaliHoffman/Ops2-Project/assets/90590030/08361b15-fcd2-47e8-aacd-222c16b2e489">
+
+
 
