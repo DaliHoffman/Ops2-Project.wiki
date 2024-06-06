@@ -1,3 +1,6 @@
+Link to ticket: https://rttest.ict.op.ac.nz/Ticket/Display.html?id=922
+
+
 #### Step 1:
 I first tried to make accounts using the dashboard when logged in as an admin but you cant set a password there as it sends a password set email to the user
 
@@ -19,9 +22,9 @@ Then logged in on the web interface as the new admin accounts:
 #### Step 4:
 And dragged and dropped the requested ISO file from my local pc to the admins documents folder
 
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/104882313/9794f293-2f1a-4447-8983-0605fb2f4984)
+
+
 The uploads took a while:
 
 ![image](https://github.com/DaliHoffman/Ops2-Project/assets/104882313/a88edf5c-258b-47fe-935e-2aad7268ed88)
-
-
-#### Step 5:
