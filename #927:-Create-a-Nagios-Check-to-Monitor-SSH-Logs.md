@@ -45,3 +45,32 @@ Note: permissions need to be changed on the `/etc/puppetlabs/puppet` directory b
 ![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/4df212f7-6b59-4c83-9ee8-cf1ad66a425b)
 
 "After"
+
+SSL errors on our puppet agents have been giving an ssl certificate error. After some investigation it is noted that the `/etc/puppetlabs/puppet/ssl` directory is missing important files. A backup of this directory is to be conducted to fix this.
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/b291d745-cd7c-401d-8d66-28d18b863659)
+
+"Management"
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/45a46fc7-88d1-4d99-9e1f-95c336ee5fcc)
+
+"Backup"
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/971dc535-b32c-426a-9f3e-d625b216e515)
+
+"Delete all of the current ssl certificates on each puppet agent" 
+Reinitiate the SSL relationship 
+
+![image](https://github.com/DaliHoffman/Ops2-Project/assets/90590030/6821a4c4-61a7-49cd-951b-75b1f8f57013)
+
+"Sign each of the certificates on the Management Server"
+
+**Steps to Fix SSL Errors**
+
+* Delete all of the current SSL certificates on each Puppet agent
+
+* Reinitiate the SSL relationship
+
+* Sign each of the certificates on the Management Server
+
+
